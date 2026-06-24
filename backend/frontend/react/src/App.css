@@ -1,0 +1,72 @@
+/* src/App.css */
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&display=swap');
+
+:root {
+  --bg-dark: #070a0e;
+  --grid-line: #121b24;
+  --accent-gold: #c8a064;
+  --text-gray: #a0aec0;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-dark);
+  background-image: 
+    linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+  background-size: 25px 25px;
+  font-family: 'Fira Code', monospace;
+  color: #ffffff;
+}
+
+/* Contenedor modular con esquinas biseladas */
+.cyber-panel {
+  background: rgba(13, 19, 26, 0.85);
+  border: 1px solid rgba(200, 160, 100, 0.2);
+  border-radius: 2px;
+  clip-path: polygon(12px 0%, 100% 0%, 100% calc(100% - 12px), calc(100% - 12px) 100%, 0% 100%, 0% 12px);
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.7);
+  transition: all 0.3s ease;
+}
+
+.cyber-panel:hover {
+  border-color: var(--accent-gold);
+  box-shadow: 0 0 12px rgba(200, 160, 100, 0.15);
+}
+
+/* Botones rectangulares cibernéticos */
+.cyber-btn {
+  background: transparent;
+  border: 1px solid var(--accent-gold);
+  color: var(--accent-gold);
+  font-family: 'Fira Code', monospace;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  padding: 10px 16px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.cyber-btn:hover, .cyber-btn.active {
+  background: var(--accent-gold);
+  color: var(--bg-dark);
+  box-shadow: 0 0 10px rgba(200, 160, 100, 0.5);
+}
+
+/* Inputs del sistema */
+.cyber-input {
+  width: 100%;
+  padding: 10px;
+  background: rgba(0, 0, 0, 0.4);
+  border: 1px solid #233142;
+  color: #fff;
+  font-family: 'Fira Code', monospace;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.cyber-input:focus {
+  border-color: var(--accent-gold);
+}
